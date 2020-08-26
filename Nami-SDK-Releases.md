@@ -1,3 +1,12 @@
+## v0.4.0
+*August 25, 2020*
+
+### Changelog
+
+- **Bugfix**: `NamiEntitlementChangeListener` now only gets triggered when there is in fact a change of entitlement takes place.
+- **Bugfix**: `NamiPurchaseResponseCallback` now only gets triggered while user is in the Google billing purchase flow.
+- Improved documentation to clearly mention that `NamiEntitlementChangeListener` would return only `active` entitlements
+
 ## v0.3.1
 *August 20, 2020*
 
