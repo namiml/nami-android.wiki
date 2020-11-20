@@ -1,22 +1,59 @@
-## v0.4.0
-*August 25, 2020*
+# v0.5.0 (November 19, 2020)
 
-### Changelog
+## Changelog
+
+### Added
+
+- `NamiPaywall` has a new paramater `styleData` which provides `PaywallStyleData` object that contains styling data for particular paywall as configured on `Nami Control Center`
+- Version of `NamiMLManager.enterCoreContent`, `NamiMLManager.exitCoreContent` and `NamiMLManager.coreAction` methods which takes a single `String` instead of `List`
+- New helper method `generateButtonLabelForPaywall` added in `NamiSKU` to generate paywall button label. You may use this to display text on SKU buttons on a linked paywall
+- Support for custom paywall styling based on how it's defined on `Nami Control Center`. Note that this only applies to `Nami` type paywall.
+
+### Changed
+
+#### Breaking Changes
+
+- Renamed callback registration methods and lambda inputs to follow a standard across the SDK
+  - `registerAnalyticsHandler` --> `registerAnalyticsListener`
+  - `registerApplicationSignInProvider` --> `registerSignInListener`
+  - `registerApplicationPaywallProvider` --> `registerPaywallRaiseListener`
+  - `registerPurchasesChangedHandler` --> `registerPurchasesChangedListener`
+  - Related typealias renamed,
+    - `NamiSignInProvider` --> `NamiSignInListener`
+    - `NamiAnalyticsCallback` --> `NamiAnalyticsListener`
+    - `NamiPurchaseResponseCallback` --> `NamiPurchaseResponseListener`
+- `NamiSKU` object has been overhauled, and it now contains reference of [SkuDetails](https://developer.android.com/reference/com/android/billingclient/api/SkuDetails) from Play Billing associated with given `NamiSKU`
+- `NamiSKU` is no longer a `Parcelable` object
+- `NamiPurchaseManager.getSkuDetails()` static method has been removed as now each `NamiSKU` contains related `SkuDetails` object
+- `NamiPurchaseSource` enum has been moved to `com.namiml.paywall` package and refactored to simply it.
+- `NamiEntitlement` has been refactored to make its properties immutable
+- `SKUType` enum renamed to `NamiSKUType`
+- `SubscriptionPeriod` enum has been made private
+
+#### Improvements / Behavioural Changes
+
+- `Entitlement` state is now maintained properly so app can request and get active entitlements even in offline mode
+- `registerPaywallRaiseListener` now provides sorted list of `NamiSKU` according to their priority defined on `Nami Control Center` so if you've a linked paywall then you no longer need to sort the SKU before displaying them
+- `NamiPurchaseResponseListener` only gets invoked while user is in purchase flow
+
+# v0.4.0 (August 25, 2020)
+
+## Changelog
 
 - **Improvement**: `NamiEntitlementChangeListener` now only gets triggered when there is in fact a change of entitlement takes place.
 - **Improvement**: `NamiPurchaseResponseCallback` now only gets triggered while user is in the Google billing purchase flow.
 - **Improvement**: Documentation to clearly mention that `NamiEntitlementChangeListener` would return only `active` entitlements
 
-## v0.3.1
-*August 20, 2020*
+# v0.3.1 (August 20, 2020)
 
-### Changelog
+## Changelog
+
 - Fix obfuscation issues related to `NamiCustomerManager` and `CustomerJourneyState`
 
-## v0.3.0
-*August 19, 2020*
+# v0.3.0 (August 19, 2020)
 
-### Changelog
+## Changelog
+
 - Allow ability to know when user closes a `blocking` paywall.
   - `NamiPaywallManager.didUserCloseBlockingNamiPaywall()`
   - `NamiPaywallManager.REQUEST_CODE_NAMI_PAYWALL`
@@ -25,10 +62,10 @@
   - `NamiCustomerManager.currentCustomerJourneyState()`
 - Provide `restore purchase` functionality via `Nami Paywall` where user would be deep linked to `Google Play` app's subscription page
 
-## v0.2.0
-*August 11, 2020*
+# v0.2.0 (August 11, 2020)
 
-### Changelog
+## Changelog
+
 - Updated `AppCompat` dependency to version `1.2.0`
 - Updated `Material Design` dependency to version `1.2.0`
 - Updated `Google Play Billing` dependency to version `3.0.0`
