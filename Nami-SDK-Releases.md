@@ -1,3 +1,29 @@
+# v1.0.0 (February 9, 2020)
+
+## Changelog
+
+### Added
+
+- `NamiPaywall` has a two new attributes (members),
+  - `formattedSkus` - List of `FormattedSku` objects which provides Skus and associated properties like `featured`. **Note** that order of the skus in list matches the order set in the Nami Control Center
+  - `useBottomOverlay` - A boolean flag to denote whether paywall has enabled or disabled use of bottom overlay on paywall UI via Nami Control Center
+- `NamiPaywallManager.raisePaywall(String, Activity)` - New method to raise paywall via a particular Developer Paywall ID
+
+### Changed
+
+#### Breaking Changes
+
+- `NamiMLManager.coreAction(List<String>)` method has been removed. Same method that takes single action `String` is still available
+
+#### Improvements / Behavioural Changes
+
+- Nami's Paywall design has been revamped for better usability, performance and better usage of screen space
+- Nami's Paywall has been restricted to portrait mode only
+- Update Google Play Billing library to version `3.0.2`
+
+### Demo apps
+
+- `BasicLinked` demo app has been updated with new paywall design just to showcase another idea of paywall UI building
 # v0.5.0 (November 19, 2020)
 
 ## Changelog
