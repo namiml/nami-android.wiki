@@ -1,3 +1,19 @@
+# v1.0.1 (February 23, 2020)
+
+## Changelog
+
+### Added
+
+- `FormattedSku` now provided `skuId` which is reference id of the SKU
+
+### Changed
+
+#### Non-breaking Changes
+
+- Dependencies updated. Important ones are listed below,
+  - `Okhttp` version updated to `4.9.0`
+  - `Kotlin` version updated to `1.4.30`
+
 # v1.0.0 (February 9, 2020)
 
 ## Changelog
