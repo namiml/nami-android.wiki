@@ -1,3 +1,19 @@
+# v1.1.1 (March 11, 2020)
+
+## Changelog
+
+### Added
+
+- New method `NamiPaywallManager.preparePaywallForDisplay()` has been added to prepare paywall before raising it. `NamiPaywallManager.raisePaywall()` should ideally be called only after confirming a success from callback via this new method. **This method helps you ensure that all data is available for the paywall before displaying it**
+- New enum `PreparePaywallError` which gets return via callback with `NamiPaywallManager.preparePaywallForDisplay()`
+
+### Changed
+
+#### Non-breaking Changes
+
+- `NamiPaywallManager.canRaisePaywall()` has been deprecated. Please replace its usage with `NamiPaywallManager.preparePaywallForDisplay()`
+- `Kotlin` version updated to `1.4.31`
+
 # v1.0.1 (February 23, 2020)
 
 ## Changelog
