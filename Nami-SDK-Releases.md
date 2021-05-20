@@ -1,4 +1,25 @@
-# v1.1.1 (March 11, 2020)
+# v1.2.0 (May 20, 2021)
+
+## Changelog
+
+### Added
+
+- Support for Paywall Smart Text in paywalls
+- `NamiSKU` now has three new fields => `name`, `displayText` and `displaySubText`
+- New methods with signature `NamiPaywallManager.processSmartText()`. **This methods injects proper values from `NamiSKU` or `NamiSKUs` in provided `smart text` and returns a final processed text.** For example, `${sku.price}` would be converted to `$1.99` while taking the price value from given `sku`.
+- Proper error handling and logging for purchase flow related errors
+- new version of `preparePaywallForDisplay` with single argument `result`callback
+- added `PLAY_BILLING_NOT_AVAILABLE` error type to `PreparePaywallError` returned by `preparePaywallForDisplay` if the SDK is not connected to Google Play Billing (and would not be able to fetch SKU data or process a purchase)
+
+### Deprecated
+
+- `preparePaywallForDisplay` method that has a callback with arguments `success` and `error`
+
+### Improvements
+
+- Redesigned parts of API interface to be easier to use from Java
+
+# v1.1.1 (March 11, 2021)
 
 ## Changelog
 
@@ -14,7 +35,7 @@
 - `NamiPaywallManager.canRaisePaywall()` has been deprecated. Please replace its usage with `NamiPaywallManager.preparePaywallForDisplay()`
 - `Kotlin` version updated to `1.4.31`
 
-# v1.0.1 (February 23, 2020)
+# v1.0.1 (February 23, 2021)
 
 ## Changelog
 
@@ -30,7 +51,7 @@
   - `Okhttp` version updated to `4.9.0`
   - `Kotlin` version updated to `1.4.30`
 
-# v1.0.0 (February 9, 2020)
+# v1.0.0 (February 9, 2021)
 
 ## Changelog
 
