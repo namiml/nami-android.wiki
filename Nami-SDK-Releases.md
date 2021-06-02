@@ -1,4 +1,15 @@
+# v1.2.1 (June 2, 2021)
+
+# Changelog
+
+## Bugfixes
+
+- In some situations, paywall smart text processing could cause a crash from a `DateParseException`
+- success and failure objects in `preparePaywallForDisplay` were obfuscated
+
 # v1.2.0 (May 20, 2021)
+
+**Note this version has been removed from Maven, please use v1.2.1**
 
 ## Changelog
 
