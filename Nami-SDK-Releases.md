@@ -25,8 +25,8 @@ Our 2.0.0 release contains several big updates including:
 - Execute a SKU change for an upgrade or downgrade any time a new purchase is made where the granted entitlements are an exact match to an already active purchase
 - Added customer journey state change callback, `registerCustomerJourneyChangedListener`
 - New enum for supported language codes `NamiLanguageCode`
-- `NamiConfiguration` now has a new member `namiLanguageCode` which is nullable and of type enum `NamiLanguageCode`. If set, it would be used to fetch language-specific config data.
-- `NamiPaywall` now has a new member `localeConfig` of type `LocaleConfig`
+- `NamiConfiguration` now has a new member `namiLanguageCode` which is nullable and of type enum `NamiLanguageCode`. If set, fetches paywalls in the specified language
+- `NamiPaywall` now has a new member `localeConfig` of type `LocaleConfig`, which contains data for localizing buttons on the paywall UI
 - Added support for paywall styles for SKU sub display text.  Includes new style variables for linked paywalls `sku_sub_display_text_color`, `sku_sub_display_text_shadow_radius﻿`, `sku_sub_display_text_shadow_color﻿`
 
 ## Enhancements
