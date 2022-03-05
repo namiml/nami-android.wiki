@@ -36,7 +36,7 @@ Our 2.0.0 release contains several big updates including:
 
 ## Bugfixes
 
-- Fix issue where there could be multiple connections to Play Billing, resulting in duplicated API calls to Nami servers.  There was no impact to customer apps from the extra calls.
+- Fixed issue where there could be multiple connections to Play Billing, resulting in duplicated API calls to Nami servers.  There was no impact to customer apps from the extra calls.
 
 ## Maintenance
 
