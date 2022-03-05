@@ -7,7 +7,7 @@ Our 2.0.0 release contains several big updates including:
 - Localization of paywalls for multi-language support
 - Support for upgrades and downgrades of subscription purchases
 - One time purchase support for both consumables and non-consumables
-- Along with a number of smaller updates
+- Various other updates noted below
 
 ## Breaking Changes
 
