@@ -1,3 +1,48 @@
+# v2.0.0 (March 4, 2022)
+
+# Changelog
+
+Our 2.0.0 release contains several big updates including:
+
+- Localization of paywalls for multi-language support
+- Support for upgrades and downgrades of subscription purchases
+- One time purchase support for both consumables and non-consumables
+- Along with a number of smaller updates
+
+## Breaking Changes
+
+- Minimum Android SDK changed from 21 to 26 (Android 8.0)
+- Breaking changes if you use linked paywall:
+  - `NamiPaywall.formattedSkus` has been replaced with `NamiPaywall.namiSkus`
+  - `NamiPaywall.privacyPolicy` and `NamiPaywall.tosLink` has been removed, and move to one deeper object `NamiPaywall.legalCitations`. `privacyPolicy` is now `privacyText`
+  - `NamiPaywall.getFooterText()` method has been renamed and moved to extension method of `LegalCitations`. It's now called `getLinkifiedLegalCitations`
+  - Display options such as `signInControl, restoreControl and allowClosing,useBottomOverlay` has been moved from `NamiPaywall` to one deeper object `NamiPaywall.displayOptions`
+- `NamiAnalyticsKeys.CAMPAIGN_TYPE` has been removed
+
+## New Features
+
+- Added support for one-time purchases
+- Execute a SKU change for an upgrade or downgrade any time a new purchase is made where the granted entitlements are an exact match to an already active purchase
+- Added customer journey state change callback, `registerCustomerJourneyChangedListener`
+- New enum for supported language codes `NamiLanguageCode`
+- `NamiConfiguration` now has a new member `namiLanguageCode` which is nullable and of type enum `NamiLanguageCode`. If set, it would be used to fetch language-specific config data.
+- `NamiPaywall` now has a new member `localeConfig` of type `LocaleConfig`
+- Added support for paywall styles for SKU sub display text.  Includes new style variables for linked paywalls `sku_sub_display_text_color`, `sku_sub_display_text_shadow_radius﻿`, `sku_sub_display_text_shadow_color﻿`
+
+## Enhancements
+
+- Acknowledge pending purchases on every app resume 
+- Improved TalkBack capabilities for text to speech on Nami paywalls
+
+## Bugfixes
+
+- Fix issue where there could be multiple connections to Play Billing, resulting in duplicated API calls to Nami servers.  There was no impact to customer apps from the extra calls.
+
+## Maintenance
+
+- Upgraded to Google Play Billing 4.0.0
+- Upgrade various dependency versions
+
 # v1.2.1 (June 2, 2021)
 
 # Changelog
