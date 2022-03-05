@@ -32,7 +32,7 @@ Our 2.0.0 release contains several big updates including:
 ## Enhancements
 
 - Acknowledge pending purchases on every app resume 
-- Improved TalkBack capabilities for text to speech on Nami paywalls
+- Accessibility: Improved TalkBack capabilities for text to speech on Nami paywalls
 
 ## Bugfixes
 
