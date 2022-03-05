@@ -41,7 +41,7 @@ Our 2.0.0 release contains several big updates including:
 ## Maintenance
 
 - Upgraded to Google Play Billing 4.0.0
-- Upgrade various dependency versions
+- Upgraded various dependency versions
 
 # v1.2.1 (June 2, 2021)
 
