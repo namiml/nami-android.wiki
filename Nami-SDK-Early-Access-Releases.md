@@ -2,12 +2,7 @@
 
 # Changelog
 
-This is the second alpha in the 3.0.0 early access release series. Changes include includes:
-
-- Support for next-generation campaigns supporting paywall a/b testing
-- Simple, yet more powerful mechanism to present paywalls
-- SDK usability improvements including easier to understand interfaces
-- Updated internal API calls to latest spec for improved performance and robustness
+This is the second alpha in the 3.0.0 early access release series. Changes include:
 
 ## New Features
 
