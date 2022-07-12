@@ -29,7 +29,6 @@ This is the second alpha in the 3.0.0 early access release series. Changes inclu
 - Put class name in logging in the event json parsing fails
 - Add correct value to source field when sending transaction event to Nami backend
 - Handle case where a past purchased product, not configured in current Nami Control Center instance, prints a helpful log rather than 400 
-improve linked paywall api by @namidan in https://github.com/namiml/sdk-android/pull/634
 
 ## Maintenance
 
