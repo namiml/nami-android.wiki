@@ -1,3 +1,13 @@
+# v2.0.1 (July 24, 2022)
+
+# Changelog
+
+Our 2.0.1 release contains a bug fix for a crash observed on some devices.
+
+## Bugfixes
+
+- Guard against crash in session end detection when SDK is not initialized
+
 # v2.0.0 (March 4, 2022)
 
 # Changelog
