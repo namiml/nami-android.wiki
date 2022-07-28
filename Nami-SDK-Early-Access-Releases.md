@@ -1,3 +1,38 @@
+# v3.0.0-alpha.03 (July 27, 2022)
+
+# Changelog
+
+This release is focused on stabilizing the SDK interfaces with the V3 spec as well as setting the stage for rendering the next-generation paywall templates in upcoming alpha releases.
+
+## Breaking Changes
+
+- Renamed `NamiEntitlementsManager.registerChangeListener` to `NamiEntitlementsManager.registerActiveEntitlementsHandler`
+- Renamed `NamiAnalyticsSupport.registerAnalyticsListener` to `NamiAnalyticsSupport.registerAnalyticsHandler`
+- Renamed `NamiCustomerManager.registerCustomerJourneyChangeListener` to `NamiCustomerManager.registerJourneyStateHandler`
+- Renamed `NamiPurchaseManager.registerPurchasesChangedListener` to  `NamiPurchaseManager.registerPurchasesChangedHandler`
+
+## New Features
+
+- N/A
+
+## Bug Fixes
+
+- Fixed crash in background service when SDK not initialized
+- Fixed NamiEntitlementsManager.registerActiveEntitlementsHandler callback not firing
+- Fixed NamiCustomerManager.registerJourneyStateHandler callback not firing
+- Better error handling for incorrect App Platform ID
+
+## Enhancements
+
+- Surface paywall sku entitlement reference for linked paywall
+
+## Maintenance
+
+- Parse backend data for next-gen paywalls
+- Bring Jetpack Compose related dependencies into the project
+- Bump Kotlin version to 1.6.10
+- Bump R8 version to 3.3.28 to resolve minify issues
+
 # v3.0.0-alpha.02 (July 12, 2022)
 
 # Changelog
