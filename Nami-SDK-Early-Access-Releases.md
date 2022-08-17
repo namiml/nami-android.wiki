@@ -13,6 +13,9 @@ This releases focuses on supporting Nami's next-generation paywall template engi
 - Add `NamiPurchase` object to `NamiPurchaseCompleteResult`
 - Add Play Billing purchase token to `NamiPurchase`
 
+## Known Issues
+
+- Live campaigns containing the 3-product paywall template (codename: starfish), results in a crash.
 
 # v3.0.0-alpha.03 (July 27, 2022)
 
