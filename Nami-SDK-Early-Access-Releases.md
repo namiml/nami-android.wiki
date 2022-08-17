@@ -1,3 +1,19 @@
+# v3.0.0-alpha.04 (August 17, 2022)
+
+# Changelog
+
+This releases focuses on supporting Nami's next-generation paywall template engine, including initial support for three templates.
+
+## New Features
+
+- Support for paywall templates (codenames: penguin, pacific, trident)
+
+## Enhancements
+
+- Add `NamiPurchase` object to `NamiPurchaseCompleteResult`
+- Add Play Billing purchase token to `NamiPurchase`
+
+
 # v3.0.0-alpha.03 (July 27, 2022)
 
 # Changelog
