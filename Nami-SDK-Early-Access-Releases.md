@@ -1,3 +1,28 @@
+# v3.0.0-alpha.05 (September 2, 2022)
+
+# Changelog
+
+This releases focuses on improvements to Nami's next-generation paywall template engine and adds support for new Smart Text variables
+
+## New Features
+
+- Initial support for 3-product paywall template (codename: starfish)
+- Add new Smart Text variables: pricePerMonth, durationInMonths, periodInMonths, periodNumberInMonths (see more: https://docs.namiml.com/v2.0/docs/paywall-smart-text)
+
+## Bug Fixes
+
+- Improved support for apps with a large number of SKUs
+
+## Enhancements
+
+- Improved support for paywall templates (codenames: penguin, pacific, trident)
+- Additional logging if the `NamiPurchaseCompleteHandler` callback can't be invoked
+
+## Known Issues
+
+- Gradients are not yet fully supported in paywall templates that use them
+- Device paywall impression and transaction events are not consistently reported to the Nami backend
+
 # v3.0.0-alpha.04 (August 17, 2022)
 
 # Changelog
