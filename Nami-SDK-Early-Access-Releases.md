@@ -15,6 +15,7 @@ This releases focuses on resolving known issues from prior releases, polish item
 
 - Add gradient color support
 - Improve upgrade/downgrade handling for apps with tiers of service
+- Add additional debug level logging during upgrade/downgrade scenarios
 
 # v3.0.0-alpha.05 (September 2, 2022)
 
