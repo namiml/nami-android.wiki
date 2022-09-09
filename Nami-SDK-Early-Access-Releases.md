@@ -1,6 +1,20 @@
+# v3.0.0-alpha.06 (September 9, 2022)
 
+# Changelog
 
+This releases focuses on resolving known issues from prior releases, polish items related to paywall templates, and improving upgrade/downgrade support.
 
+## Bug Fixes
+
+- Improve feature badge rendering on trident template
+- Improve product button rendering on starfish template
+- Add missing product subtext on starfish template
+- Resolve missing impression and transaction events
+
+## Enhancements
+
+- Add gradient color support
+- Improve upgrade/downgrade handling for apps with tiers of service
 
 # v3.0.0-alpha.05 (September 2, 2022)
 
