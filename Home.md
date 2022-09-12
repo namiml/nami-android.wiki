@@ -1,8 +1,8 @@
 Here are resources related to the Nami Android SDK:
 
 ## Release Notes
-- [Stable]()
-- [Early Access]()
+- [Stable](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases)
+- [Early Access](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases)
 
 ## Documentation
 
