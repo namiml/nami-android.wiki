@@ -1,6 +1,7 @@
 Nami's Android SDK utilizes the following open source software:
 
-Package                       | License    | Source 
+Package | License | Source 
+------- | ------- | ------
 kotlin                        | Apache-2.0 | https://github.com/JetBrains/kotlin 
 kotlinx-collections-immutable | Apache-2.0 | https://github.com/Kotlin/kotlinx.collections.immutable
 androidx                      | Apache-2.0 | https://github.com/androidx/androidx
