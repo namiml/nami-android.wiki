@@ -1,3 +1,26 @@
+# v3.0.0-alpha.07 (September 30, 2022)
+
+# Changelog
+
+## New Features
+
+- New [paywall templates](https://docs.namiml.com/docs/understanding-the-paywall-creator-layout): Mantis, Venice
+- Added a new [Smart Text](https://docs.namiml.com/v2.0/docs/paywall-smart-text) variable: `percentagePriceDifferenceFromSku`
+- Added `NamiCustomerManager.registerAccountStateHandler` to make it easier to respond to login and logout calls. See [SDK Reference](https://docs.namiml.com/v2.0/reference/registeraccountstatehandler) for details.
+- Initial support for paywalls with more than one group of products
+- Initial support for Android TV
+
+## Bug Fixes
+
+- Fix crash due to unhandled exception for API paginated requests
+- Fix crash related to a SDK service that attempts to start when app is in background
+- For templates supporting gradients, correct gradient direction
+
+## Enhancements
+
+- Provide better error message in logs when campaign launch fails
+- Adjust template padding behavior
+
 # v3.0.0-alpha.06 (September 9, 2022)
 
 # Changelog
