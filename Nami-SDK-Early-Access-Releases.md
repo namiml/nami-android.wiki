@@ -8,9 +8,13 @@
 
 ## Bug Fixes
 
-- Fix fix bug that prevented past purchase validation for products no longer present on paywalls
+- Fix bug that prevented past purchase validation for products no longer present on paywalls
 - Fix another crash related to a SDK service that attempts to start when app is in background
 
+## Maintenance
+
+- Change Basic sample app to minimum SDK version 25
+- Fix UI thread issue in Java sample code
 
 # v3.0.0-alpha.07 (September 30, 2022)
 
