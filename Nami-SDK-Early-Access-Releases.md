@@ -1,3 +1,17 @@
+# v3.0.0-alpha.08 (October XX, 2022)
+
+# Changelog
+
+## New Features
+
+- Lower minimum SDK version to 25. See [version 25 compatibility](https://docs.namiml.com/docs/supporting-android-minimum-version-25) for details.
+
+## Bug Fixes
+
+- Fix fix bug that prevented past purchase validation for products no longer present on paywalls
+- Fix another crash related to a SDK service that attempts to start when app is in background
+
+
 # v3.0.0-alpha.07 (September 30, 2022)
 
 # Changelog
