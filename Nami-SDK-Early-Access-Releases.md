@@ -4,7 +4,7 @@
 
 ## New Features
 
-- Lower minimum SDK version to 25. See [version 25 compatibility](https://docs.namiml.com/docs/supporting-android-minimum-version-25) for details.
+- Lower Android minimum SDK version to 25. See [compatibility guide](https://docs.namiml.com/docs/supporting-android-minimum-version-25) for details.
 
 ## Bug Fixes
 
