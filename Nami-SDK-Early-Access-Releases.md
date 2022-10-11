@@ -1,4 +1,4 @@
-# v3.0.0-alpha.08 (October XX, 2022)
+# v3.0.0-alpha.08 (October 11, 2022)
 
 # Changelog
 
