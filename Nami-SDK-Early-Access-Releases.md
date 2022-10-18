@@ -1,3 +1,16 @@
+# v3.0.0-alpha.09 (October 18, 2022)
+
+# Changelog
+
+## New Features
+- Added a new paywall [Smart Text](https://docs.namiml.com/v2.0/docs/paywall-smart-text) variable: `priceDifferenceFromSku`
+- Improved support for customers bringing their own Play Billing implementation
+
+## Enhancements
+
+- Improved support for Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
+- Add initial support for upcoming paywall templates
+
 # v3.0.0-alpha.08 (October 11, 2022)
 
 # Changelog
