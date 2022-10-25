@@ -5,7 +5,7 @@
 ## Bug Fixes
 - Removed a background service responsible for some crashes
 - Improved paywall display behavior on Android TV
-- Fixed `priceDifferenceFromSku` [Smart Text](https://docs.namiml.com/v2.0/docs/paywall-smart-text) calculation
+- Fixed calculation for [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable `priceDifferenceFromSku`
 
 ## Enhancements
 
@@ -17,7 +17,7 @@
 # Changelog
 
 ## New Features
-- Added a new paywall [Smart Text](https://docs.namiml.com/v2.0/docs/paywall-smart-text) variable: `priceDifferenceFromSku`
+- Added a new paywall [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable: `priceDifferenceFromSku`
 - Improved support for customers bringing their own Play Billing implementation
 
 ## Enhancements
@@ -50,7 +50,7 @@
 ## New Features
 
 - New [paywall templates](https://docs.namiml.com/docs/understanding-the-paywall-creator-layout): Mantis, Venice
-- Added a new [Smart Text](https://docs.namiml.com/v2.0/docs/paywall-smart-text) variable: `percentagePriceDifferenceFromSku`
+- Added a new [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable: `percentagePriceDifferenceFromSku`
 - Added `NamiCustomerManager.registerAccountStateHandler` to make it easier to respond to login and logout calls. See [SDK Reference](https://docs.namiml.com/v2.0/reference/registeraccountstatehandler) for details.
 - Initial support for paywalls with more than one group of products
 - Initial support for Android TV
@@ -94,7 +94,7 @@ This releases focuses on improvements to Nami's next-generation paywall template
 ## New Features
 
 - Initial support for 3-product paywall template (codename: starfish)
-- Add new Smart Text variables: pricePerMonth, durationInMonths, periodInMonths, periodNumberInMonths (see more: https://docs.namiml.com/v2.0/docs/paywall-smart-text)
+- Add new Smart Text variables: pricePerMonth, durationInMonths, periodInMonths, periodNumberInMonths (see more: https://docs.namiml.com/docs/paywall-smart-text)
 
 ## Bug Fixes
 
