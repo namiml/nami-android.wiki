@@ -1,3 +1,17 @@
+# v3.0.0-alpha.10 (October 25, 2022)
+
+# Changelog
+
+## Bug Fixes
+- Removed a background service responsible for some crashes
+- Improved paywall display behavior on Android TV
+- Fixed `priceDifferenceFromSku` [Smart Text](https://docs.namiml.com/v2.0/docs/paywall-smart-text) calculation
+
+## Enhancements
+
+- Further improvements to support for Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
+- Additional enhancements to support for upcoming paywall templates
+
 # v3.0.0-alpha.09 (October 18, 2022)
 
 # Changelog
