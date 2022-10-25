@@ -9,7 +9,7 @@
 
 ## Enhancements
 
-- Further improvements to support for Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
+- Further improvements to support for Nami cross-platform SDKs
 - Additional enhancements to support for upcoming paywall templates
 
 # v3.0.0-alpha.09 (October 18, 2022)
