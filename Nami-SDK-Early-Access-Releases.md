@@ -1,3 +1,20 @@
+# v3.0.0-alpha.10 (November 4, 2022)
+
+# Changelog
+
+## New Features
+- Added `LaunchCampaignResult.PurchaseChanged` to [NamiCampaignManager.launch](https://docs.namiml.com/reference/launch) result callback to surface changes purchase events occurring the launch lifecycle.
+- Added additional `paywallActionCallback` to [NamiCampaignManager.launch](https://docs.namiml.com/reference/launch) to allow the monitoring of the user's paywall interactions (see: [NamiPaywallAction](https://docs.namiml.com/reference/namipaywallaction)) as they occur
+- Added `NamiPaywallManager.registerCloseHandler` to allow [override of paywall close behavior] when implemented (https://docs.namiml.com/reference/registerclosehandler)
+
+## Bug Fixes
+- 
+
+## Enhancements
+
+- 
+
+
 # v3.0.0-alpha.10 (October 25, 2022)
 
 # Changelog
