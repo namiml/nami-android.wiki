@@ -1,3 +1,13 @@
+# v3.0.0-alpha.12 (November 9, 2022)
+
+# Changelog
+
+## New Features
+- Support for V1 of Brighton paywall template
+
+## Bug Fixes
+- Improved robustness gathering required Google Play product details before paywall display
+
 # v3.0.0-alpha.11 (November 4, 2022)
 
 # Changelog
