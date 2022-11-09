@@ -4,6 +4,7 @@
 
 ## New Features
 - Support for V1 of Brighton paywall template
+- Advanced use case: support for overriding device language with a `NamiLanguageCode`
 
 ## Bug Fixes
 - Improved robustness gathering required Google Play product details before paywall display
