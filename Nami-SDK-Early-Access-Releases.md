@@ -6,6 +6,10 @@
 - Support for V1 of Brighton paywall template
 - Advanced use case: support for overriding device language with a `NamiLanguageCode`
 
+## Enhancements
+- Add additional symbols for use within paywall templates
+- Support changing symbol color on templates that support them
+
 ## Bug Fixes
 - Improved robustness of gathering required Google Play product details before paywall display
 
