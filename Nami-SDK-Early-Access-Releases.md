@@ -7,7 +7,7 @@
 - Advanced use case: support for overriding device language with a `NamiLanguageCode`
 
 ## Bug Fixes
-- Improved robustness gathering required Google Play product details before paywall display
+- Improved robustness of gathering required Google Play product details before paywall display
 
 # v3.0.0-alpha.11 (November 4, 2022)
 
