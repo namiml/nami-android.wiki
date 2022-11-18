@@ -3,6 +3,7 @@
 # Changelog
 
 ## New Features
+ 
 - Support for V1 of Brighton paywall template
 - Advanced use case: support for overriding device language with a `NamiLanguageCode`
 - Added `LaunchCampaignResult.PurchaseChanged` to [NamiCampaignManager.launch](https://docs.namiml.com/reference/launch) result callback to surface changes purchase events occurring the launch lifecycle.
@@ -54,6 +55,8 @@
 
 ## Enhancements
 
+- Register Android TV back button actions 
+- Support for focus states on living room paywalls
 - Add additional symbols for use within paywall templates
 - Support changing symbol color on templates that support them
 - UI improvements for paywall templates with horizontal products
