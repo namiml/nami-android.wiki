@@ -1,3 +1,119 @@
+# v3.0.0 (Nov 17, 2022)
+
+# Changelog
+
+## New Features
+- Support for V1 of Brighton paywall template
+- Advanced use case: support for overriding device language with a `NamiLanguageCode`
+- Added `LaunchCampaignResult.PurchaseChanged` to [NamiCampaignManager.launch](https://docs.namiml.com/reference/launch) result callback to surface changes purchase events occurring the launch lifecycle.
+- Added additional `paywallActionCallback` to [NamiCampaignManager.launch](https://docs.namiml.com/reference/launch) to allow the monitoring of the user's paywall interactions (see: [NamiPaywallAction](https://docs.namiml.com/reference/namipaywallaction)) as they occur
+- Added `NamiPaywallManager.registerCloseHandler` to allow [override of paywall close behavior](https://docs.namiml.com/reference/registerclosehandler) when implemented 
+- Support for paywall templates with product selection that is separated from the buy action
+- Added a new paywall [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable: `priceDifferenceFromSku`
+- Improved support for customers bringing their own Play Billing implementation
+- Lower Android minimum SDK version to 25. See [compatibility guide](https://docs.namiml.com/docs/supporting-android-minimum-version-25) for details.
+- New [paywall templates](https://docs.namiml.com/docs/understanding-the-paywall-creator-layout): Mantis, Venice
+- Added a new [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable: `percentagePriceDifferenceFromSku`
+- Added `NamiCustomerManager.registerAccountStateHandler` to make it easier to respond to login and logout calls. See [SDK Reference](https://docs.namiml.com/v2.0/reference/registeraccountstatehandler) for details.
+- Initial support for paywalls with more than one group of products
+- Initial support for Android TV
+- Initial support for 3-product paywall template (codename: starfish)
+- Add new Smart Text variables: pricePerMonth, durationInMonths, periodInMonths, periodNumberInMonths (see more: https://docs.namiml.com/docs/paywall-smart-text)
+- Support for paywall templates (codenames: penguin, pacific, trident)
+- Support for next-generation campaigns supporting paywall a/b testing
+- Simple, yet more powerful mechanism to present paywalls
+- SDK usability improvements including easier to understand interfaces
+- Updated internal API calls to latest spec for improved performance and robustness
+- Improved NamiCampaignManager and NamiPaywallManager for new style campaigns and paywalls
+- Add `NamiEntitlementManager.refresh` to get latest entitlement state from Nami servers
+
+## Breaking Changes
+
+- Renamed `NamiEntitlementsManager.registerChangeListener` to `NamiEntitlementsManager.registerActiveEntitlementsHandler`
+- Renamed `NamiAnalyticsSupport.registerAnalyticsListener` to `NamiAnalyticsSupport.registerAnalyticsHandler`
+- Renamed `NamiCustomerManager.registerCustomerJourneyChangeListener` to `NamiCustomerManager.registerJourneyStateHandler`
+- Renamed `NamiPurchaseManager.registerPurchasesChangedListener` to  `NamiPurchaseManager.registerPurchasesChangedHandler`
+- Remove `NamiPaywallManager.registerApplicationAutoRaisePaywallBlocker`
+- Paywalls are now raised using NamiCampaignManager
+  - `NamiPaywall.raisePaywall` replaced by `NamiCampaignManager.launch`
+- Simplified linking device to an external account via external ID
+  - `Nami.setExternalIdentifier` replaced by `NamiCustomerManager.login`
+  - `Nami.clearExternalIdentifier` replaced by `NamiCustomerManager.logout`
+  - `Nami.getExternalIdentifier` replaced by `NamiCustomerManager.loggedInId`
+  - Added `NamiCustomerManager.isLoggedIn`
+  - Removed `NamiExternalIdentifierType`
+- Updated several interfaces for clarity
+  - Renamed `NamiEntitlementManager.registerEntitlementChangeListener` to `NamiEntitlementManager.registerChangeHandler`
+  - Renamed `NamiPaywallManager.registerSignInListener` to `NamiPaywallManager.registerSignInHandler`
+  - Renamed `NamiPaywallManager.registerPaywallRaiseListener` to NamiPaywallManager.renderCustomUiHandler`
+- Ability to set untrusted entitlements moving to backend API
+  - Removed `NamiEntitlmentManager.setEntitlements`
+  - Removed `NamiEntitlmentManager.getEntitlements`
+  - Removed `NamiEntitlmentManager.clearEntitlements`
+  - Removed `NamiPlatformType`
+
+## Enhancements
+
+- Add additional symbols for use within paywall templates
+- Support changing symbol color on templates that support them
+- UI improvements for paywall templates with horizontal products
+- Further improvements to support for Nami cross-platform SDKs
+- Additional enhancements to support for upcoming paywall templates
+- Improved support for Nami cross-platform SDKs (e.g. Flutter, React Native, Xamarin)
+- Add initial support for upcoming paywall templates
+- Provide better error message in logs when campaign launch fails
+- Adjust template padding behavior
+- Add gradient color support
+- Improve upgrade/downgrade handling for apps with tiers of service
+- Add additional debug level logging during upgrade/downgrade scenarios
+- Improved support for apps with a large number of SKUs
+- Improved support for paywall templates (codenames: penguin, pacific, trident)
+- Additional logging if the `NamiPurchaseCompleteHandler` callback can't be invoked
+- Add `NamiPurchase` object to `NamiPurchaseCompleteResult`
+- Add Play Billing purchase token to `NamiPurchase`
+- Surface paywall sku entitlement reference for linked paywall
+- Paywall impressions, session, and transaction events upgraded to V3 spec; will now show up in Control Center > Developer
+- Updated Basic sample app to include `Refresh Entitlements` button
+- Improved log message when a campaign with linked paywall is launched, but `NamiPaywallManager.renderCustomUiHandler` is not implemented
+
+
+## Bugfixes
+
+- Improved robustness of gathering required Google Play product details before paywall display
+- Removed a background service responsible for some crashes
+- Improved paywall display behavior on Android TV
+- Fixed calculation for [Smart Text](https://docs.namiml.com/docs/paywall-smart-text) variable `priceDifferenceFromSku`
+- Fix bug that prevented past purchase validation for products no longer present on paywalls
+- Fix another crash related to a SDK service that attempts to start when app is in background
+- Fix crash due to unhandled exception for API paginated requests
+- Fix crash related to a SDK service that attempts to start when app is in background
+- For templates supporting gradients, correct gradient direction
+- Improve feature badge rendering on trident template
+- Improve product button rendering on starfish template
+- Add missing product subtext on starfish template
+- Resolve missing impression and transaction events
+- Fixed crash in background service when SDK not initialized
+- Fixed NamiEntitlementsManager.registerActiveEntitlementsHandler callback not firing
+- Fixed NamiCustomerManager.registerJourneyStateHandler callback not firing
+- Better error handling for incorrect App Platform ID
+- Gracefully handle unknown (to the SDK) paywall types
+
+## Maintenance
+
+- Change Basic sample app to minimum SDK version 25
+- Fix UI thread issue in Java sample code
+- Rename `NamiPaywallRaiseListener` to `NamiPaywallDataProvider` to align with V3 spec
+- Update Nami configure function parameter names to align with V3 spec
+- Removed dead code related to V2 api spec
+- Update sample apps to use new interfaces
+- Migrate core API requests to Nami V3 API spec
+- Update maven publish location to https://packages.namiml.com/NamiSDK/Android/
+- Dependency update for building on M1 Macs
+- Parse backend data for next-gen paywalls
+- Bring Jetpack Compose related dependencies into the project
+- Bump Kotlin version to 1.6.10
+- Bump R8 version to 3.3.28 to resolve minify issues
+
 # v2.0.1 (July 24, 2022)
 
 # Changelog
