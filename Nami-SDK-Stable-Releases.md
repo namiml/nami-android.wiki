@@ -1,3 +1,18 @@
+# v3.0.1 (December 6, 2022)
+
+## New Features
+
+- Introduce Carousel component for supported paywall templates
+
+## Enhancements
+
+- Improve focus state on living room paywalls
+- Provide localizations for Smart Text variable ${sku.duration} in (ES, EN, DE, FR, JA)
+
+## Bug Fixes
+
+- Resolve first run crash for Linked Paywalls launched before products have finished fetch
+
 # v3.0.0 (Nov 22, 2022)
 
 # Changelog
