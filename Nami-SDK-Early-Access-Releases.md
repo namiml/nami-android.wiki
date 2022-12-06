@@ -1,7 +1,5 @@
 # v3.0.0-alpha.12 (November 9, 2022)
 
-# Changelog
-
 ## New Features
 - Support for V1 of Brighton paywall template
 - Advanced use case: support for overriding device language with a `NamiLanguageCode`
