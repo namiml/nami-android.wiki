@@ -7,7 +7,7 @@
 ## Enhancements
 
 - Improve focus state on living room paywalls
-- Provide localizations for Smart Text sku `duration` variable in (ES, EN, DE, FR, JA)
+- Provide localizations for Smart Text sku `duration` period variables in 48 languages
 
 ## Bug Fixes
 
