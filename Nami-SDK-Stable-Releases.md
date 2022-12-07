@@ -1,3 +1,9 @@
+# v3.0.2 (December 7, 2022)
+
+## Bug Fixes
+
+- Resolve localization for sku `durationInMonths` and `periodInMonths` variables
+
 # v3.0.1 (December 7, 2022)
 
 ## New Features
