@@ -1,4 +1,4 @@
-# v3.0.1 (December 6, 2022)
+# v3.0.1 (December 7, 2022)
 
 ## New Features
 
