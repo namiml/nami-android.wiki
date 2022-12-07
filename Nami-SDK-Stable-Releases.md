@@ -2,7 +2,7 @@
 
 ## Bug Fixes
 
-- Resolve localization for sku `durationInMonths` and `periodInMonths` variables
+- Resolve localization issue for sku `durationInMonths` and `periodInMonths` variables
 
 # v3.0.1 (December 7, 2022)
 
