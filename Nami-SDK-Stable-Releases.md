@@ -138,6 +138,12 @@
 - Bump Kotlin version to 1.6.10
 - Bump R8 version to 3.3.28 to resolve minify issues
 
+# v2.0.2 (December 14, 2022)
+
+# Changelog
+
+- Add optional completion handler to `setExternalIdentifier` and `clearExternalIdentifier`
+
 # v2.0.1 (July 24, 2022)
 
 # Changelog
