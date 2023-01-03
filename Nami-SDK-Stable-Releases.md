@@ -1,3 +1,9 @@
+# v3.0.3 (January 3, 2022)
+
+## Bug Fixes
+
+- Fix issue selecting default sku no-code paywalls with multiple product groups
+
 # v3.0.2 (December 7, 2022)
 
 ## Bug Fixes
