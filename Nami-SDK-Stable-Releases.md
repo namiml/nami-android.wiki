@@ -1,3 +1,18 @@
+# v3.0.4 (January 17, 2022)
+
+## New Features
+
+- Support for Dark Mode in compatible paywall templates
+
+## Bug Fixes
+
+- Fix slide text font size not being honored on paywalls with carousel component
+- Fix to improve PNG image loading for paywalls with a carousel component
+
+## Enhancements
+
+- Internal improvements for future paywall templates
+
 # v3.0.3 (January 3, 2022)
 
 ## Bug Fixes
