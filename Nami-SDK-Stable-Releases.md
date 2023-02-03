@@ -1,8 +1,8 @@
-# v3.0.5 (February 2, 2022)
+# v3.0.5 (February 3, 2022)
 
 ## New Features
 
-- Support for Dark Mode in compatible paywall templates
+- Add support for Amazon Appstore & Fire TV devices
 
 ## Bug Fixes
 
