@@ -1,4 +1,4 @@
-# v3.0.5 (February 3, 2022)
+# v3.0.5 (February 3, 2023)
 
 ## New Features
 
@@ -14,7 +14,7 @@
 - Improve support for paywall templates with custom fonts
 - Improved support for long legal text
 
-# v3.0.4 (January 17, 2022)
+# v3.0.4 (January 17, 2023)
 
 ## New Features
 
@@ -29,7 +29,7 @@
 
 - Internal improvements for future paywall templates
 
-# v3.0.3 (January 3, 2022)
+# v3.0.3 (January 3, 2023)
 
 ## Bug Fixes
 
