@@ -1,3 +1,19 @@
+# v3.0.5 (February 2, 2022)
+
+## New Features
+
+- Support for Dark Mode in compatible paywall templates
+
+## Bug Fixes
+
+- Ensure images fit better on some paywall designs
+
+## Enhancements
+
+- Support minimum API version 22
+- Improve support for paywall templates with custom fonts
+- Improved support for long legal text
+
 # v3.0.4 (January 17, 2022)
 
 ## New Features
