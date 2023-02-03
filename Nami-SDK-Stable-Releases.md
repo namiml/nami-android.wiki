@@ -2,8 +2,6 @@
 
 ## New Features
 
-- Add support for Amazon Appstore & Fire TV devices
-
 ## Bug Fixes
 
 - Ensure images fit better on some paywall designs
