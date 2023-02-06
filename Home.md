@@ -6,7 +6,7 @@ Here are resources related to the Nami Android SDK:
 
 ## Documentation
 
-- [SDK Reference](https://docs.namiml.com/v2.0/reference/)
+- [SDK Reference](https://docs.namiml.com/reference/)
 
 ## References
 - [Third-Party Software](https://github.com/namiml/nami-android/wiki/Third-Party-Software)
