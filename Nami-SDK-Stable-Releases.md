@@ -4,10 +4,10 @@
 
 ## New Features
 
-- Add `NamiCampaignManager.allCampaigns` to get the list of available `NamiCampaign`
-- Add `NamiCampaignManager.registerAvailableCampaignsHandler` which returns a list of available Nami campaigns when updates are available.
-- Add `NamiCampaignManager.isCampaignAvailable` to check if a campaign is available
-- Add `NamiCampaignManager.refresh` to request a fetch of the latest live campaigns for the device from the Nami backend
+- Added `NamiCampaignManager.allCampaigns` to get the list of available `NamiCampaign`
+- Added `NamiCampaignManager.registerAvailableCampaignsHandler` which returns a list of available Nami campaigns when updates are available.
+- Added `NamiCampaignManager.isCampaignAvailable` to check if a campaign is available
+- Added `NamiCampaignManager.refresh` to request a fetch of the latest live campaigns for the device from the Nami backend
 
 ## Enhancements
 - Pass a full `NamiSKU` through the `NamiCampaignManager.launch` paywall action callbacks and `NamiPurchase` objects coming from `NamiPurchaseManager. registerPurchasesChangedHandler` 
