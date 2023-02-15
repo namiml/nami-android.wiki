@@ -1,3 +1,23 @@
+# v3.0.6 (February 15, 2023)
+
+# Changelog
+
+## New Features
+
+- Add `NamiCampaignManager.allCampaigns` to get the list of available `NamiCampaign`
+- Add `NamiCampaignManager.registerAvailableCampaignsHandler` which returns a list of available Nami campaigns when updates are available.
+- Add `NamiCampaignManager.isCampaignAvailable` to check if a campaign is available
+- Add `NamiCampaignManager.refresh` to request a fetch of the latest live campaigns for the device from the Nami backend
+
+## Enhancements
+- Pass a full `NamiSKU` through the `NamiCampaignManager.launch` paywall action callbacks and `NamiPurchase` objects coming from `NamiPurchaseManager. registerPurchasesChangedHandler` 
+- Support more Smart Text options on Amazon Appstore
+- Discovery of historical purchases on Amazon Appstore
+
+## Bug Fixes
+- Ensure NAMI_PURCHASE_SELECTED_SKU  passes through a `NamiSKU`
+- Resolve rare issue where product-button Smart Text was not being substituted on paywall open
+
 # v3.0.5 (February 3, 2023)
 
 ## New Features
