@@ -1,3 +1,23 @@
+# v3.0.7 (March 2, 2023)
+
+# Changelog
+
+## New Features
+- Support for paywall personalization
+
+## Enhancements
+- Support for upcoming paywall templates
+
+## Bug Fixes
+- Fix to ensure `LaunchCampaignResult` callback fires
+- Fix for close button font size not being honored
+- Fix for icon sitting too close to edge of product button
+- For for star icon not being available to paywall templates
+- Fix for exception in Amazon IAP Billing when no skus are on the paywall
+- Update paywall data when `NamiCampaignManager.refresh` is called
+
+- Resolve issues with rendering for Honest Trial paywall template
+
 # v3.0.6 (February 15, 2023)
 
 # Changelog
