@@ -1,3 +1,16 @@
+# v3.0.8 (April 11, 2023)
+
+# Changelog
+
+## Enhancements
+- Support strikethrough text decoration
+- Support additional icons
+- Add generic flavor of `NamiPaywallManager.buySkuComplete` method to support cross-platform bridge SDKs
+
+## Bug Fixes
+- Use purchase timestamp from Google Play in NamiPurchase objects passed back in purchase changed handlers
+- Fix product text alignment on Beluga template
+
 # v3.0.7 (March 3, 2023)
 
 # Changelog
@@ -15,7 +28,6 @@
 - For for star icon not being available to paywall templates
 - Fix for exception in Amazon IAP Billing when no skus are on the paywall
 - Update paywall data when `NamiCampaignManager.refresh` is called
-
 - Resolve issues with rendering for Honest Trial paywall template
 
 # v3.0.6 (February 15, 2023)
