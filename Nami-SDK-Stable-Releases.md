@@ -6,7 +6,7 @@
 
 ## Enhancements
 
-- Include campaign id, campaign label (if available), and paywall id in PaywallActionHandler events
+- Include campaign id, campaign label (if available), and paywall id in `PaywallActionHandler` events
 Internal improvements to paywall template color handling
 - Add form factors to be used by campaign targeting
 
