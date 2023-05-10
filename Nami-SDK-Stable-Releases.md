@@ -1,3 +1,16 @@
+# 3.0.9 (May 8, 2023)
+
+## New Features
+
+- Link/unlink a device to a Customer Data Platform using `NamiCustomer.setCustomerDataPlatformId` and `NamiCustomer.clearCustomerDataPlatformId`. Add routing of success/error through `NamiAccountStateHandler` callback.
+
+## Enhancements
+
+- Include campaign id, campaign label (if available), and paywall id in PaywallActionHandler events
+Internal improvements to paywall template color handling
+- Add form factors to be used by campaign targeting
+
+
 # v3.0.8 (April 11, 2023)
 
 # Changelog
