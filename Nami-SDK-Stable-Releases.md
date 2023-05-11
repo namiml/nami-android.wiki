@@ -2,7 +2,7 @@
 
 ## New Features
 
-- Link/unlink a device to a Customer Data Platform using `NamiCustomer.setCustomerDataPlatformId` and `NamiCustomer.clearCustomerDataPlatformId`. Add routing of success/error through `NamiAccountStateHandler` callback.
+- Link/unlink a device to a Customer Data Platform using `NamiCustomerManager.setCustomerDataPlatformId` and `NamiCustomerManager.clearCustomerDataPlatformId`. Add routing of success/error through `NamiAccountStateHandler` callback.
 
 ## Enhancements
 
