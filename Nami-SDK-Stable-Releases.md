@@ -1,3 +1,10 @@
+# 3.0.10 (May 25, 2023)
+
+## Enhancements
+- Support strikethrough on paywall text elements
+- Support RGBA color formats
+- Other internal improvements
+
 # 3.0.9 (May 10, 2023)
 
 ## New Features
