@@ -1,3 +1,11 @@
+# 3.0.11 (May 29, 2023)
+
+## Enhancements
+- Add `NamiPaywallManager.dismiss` facilitate closing the paywall
+
+## Bugfixes
+- Always allow `NamiPaywallManager.registerBuySkuManager` to be registered
+
 # 3.0.10 (May 25, 2023)
 
 ## Enhancements
