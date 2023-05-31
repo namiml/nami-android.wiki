@@ -1,3 +1,11 @@
+# 3.0.12 (May 31, 2023)
+
+## Enhancements
+- Add support for drop shadows in supporting paywall templates
+
+## Bugfixes
+- Expose public interfaces for `NamiCustomerManager` methods `setCustomerAttribute`, `getCustomerAttribute`, `clearCustomerAttribute` `clearCustomerAttributes, 
+
 # 3.0.11 (May 29, 2023)
 
 ## Enhancements
