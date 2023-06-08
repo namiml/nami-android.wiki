@@ -1,3 +1,15 @@
+# 3.0.13 (Jun 7, 2023)
+
+## Enhancements
+- Support paywall templates with multiple product containers
+- Apply dynamic spacing between bullet character and text in list
+- Honor style traits at a product sku level
+- Support Android compileSdk version 32
+
+## Bugfixes
+- Resolve inconsistent spacing issues vs. Apple
+- Improve width handling in certain paywall template product containers 
+
 # 3.0.12 (May 31, 2023)
 
 ## Enhancements
