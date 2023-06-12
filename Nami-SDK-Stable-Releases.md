@@ -1,3 +1,12 @@
+# 3.0.14 (Jun 12, 2023)
+
+## New Features
+- Support for whitelisting product groups at `launch` for supported multi-product group paywall templates
+- Support for passing custom K/V attributes at `launch` for supported advanced paywall templates
+
+## Bugfixes
+- Fix vertical container height issue impacting Brighton v6.1
+
 # 3.0.13 (Jun 7, 2023)
 
 ## Enhancements
