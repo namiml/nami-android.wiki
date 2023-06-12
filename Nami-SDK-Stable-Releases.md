@@ -1,3 +1,8 @@
+# 3.0.15 (Jun 12, 2023)
+
+## Bugfixes
+- Modify proguard rules to avoid conflict with other obfuscated libraries
+
 # 3.0.14 (Jun 12, 2023)
 
 ## New Features
