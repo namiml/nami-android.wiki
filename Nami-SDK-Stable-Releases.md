@@ -1,3 +1,8 @@
+# 3.0.16 (Jun 13, 2023)
+
+## Bugfixes
+- Resolve corner radius and text position for seagull template
+
 # 3.0.15 (Jun 12, 2023)
 
 ## Bugfixes
@@ -10,7 +15,7 @@
 - Support for passing custom K/V attributes at `launch` for supported advanced paywall templates
 
 ## Bugfixes
-- Fix vertical container height issue impacting Brighton v6.1
+- Fix vertical container height issue impacting brighton v6.1
 
 # 3.0.13 (Jun 7, 2023)
 
