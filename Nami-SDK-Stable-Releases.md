@@ -1,3 +1,19 @@
+# v3.0.17 (June 19, 2023)
+
+# Changelog
+
+## New Features
+- Support for upcoming deep linking campaigns
+
+## Enhancements
+- Additional metadata included in `paywallActionHandler` callbacks
+- Support for dynamic sign-in control on supported templates
+- Support for custom accessibility hint for paywall product buttons
+
+## Bugfix
+- Fix issue with loading app config from initial configuration files
+- Fix issue with trailing slash when specifying a custom api hostname
+
 # 3.0.16 (Jun 13, 2023)
 
 ## Bugfixes
