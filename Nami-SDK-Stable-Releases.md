@@ -8,6 +8,7 @@
 ## Enhancements
 - Support setting legal link font color
 - Support link processing when using custom fonts
+- Filter campaigns by device form factor
 
 ## Bugfixes
 - Fix issue with transaction reporting
