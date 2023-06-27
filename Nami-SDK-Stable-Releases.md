@@ -1,3 +1,19 @@
+# v3.0.18 (Jun 27, 2023)
+
+# Changelog
+
+## New Features
+- Support for anonymous mode - advanced use case
+
+## Enhancements
+- Support setting legal link font color
+- Support link processing when using custom fonts
+
+## Bugfixes
+- Fix issue with transaction reporting
+- Fix issue with tablet paywall not presenting in landscape
+- Fix issue where product data didn't always update on the paywall
+
 # v3.0.17 (Jun 19, 2023)
 
 # Changelog
