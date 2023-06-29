@@ -2,6 +2,13 @@
 
 # Changelog
 
+## Bugfixes
+- Resolve issue where products weren't always loading from a launch quickly after app load 
+
+# v3.0.18 (Jun 27, 2023)
+
+# Changelog
+
 ## New Features
 - Support for anonymous mode - advanced use case
 
