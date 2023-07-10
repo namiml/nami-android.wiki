@@ -1,3 +1,22 @@
+# v3.0.21 (Jul 10, 2023)
+
+# Changelog
+
+## Bugfix
+- Fix an issue with impression reporting
+- Fix an issue with focus text color not applying to buttons
+
+## Enhancement
+- Support version of `NamiCampaignManager.isAvailableCampaign` that accepts a `Uri` for deep link campaigns
+- Launch performance improvement on TV devices
+
+# v3.0.20 (Jun 29, 2023)
+
+# Changelog
+
+## Enhancement
+- Support version of `NamiCampaignManager.isAvailableCampaign` that accepts a `Uri` for deep link campaigns
+
 # v3.0.19 (Jun 29, 2023)
 
 # Changelog
