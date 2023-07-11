@@ -1,3 +1,11 @@
+# v3.0.22 (Jul 11, 2023)
+
+# Changelog
+
+## Bugfix
+- Fix a crash when `NamiCustoerManager.isLoggedIn` was called too early in the lifecycle.
+- Fix an issue with image display on certain TV paywall templates
+
 # v3.0.21 (Jul 10, 2023)
 
 # Changelog
