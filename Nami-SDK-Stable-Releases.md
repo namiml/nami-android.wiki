@@ -1,3 +1,12 @@
+# v3.0.23 (Jul 17, 2023)
+
+# Changelog
+
+## Enhancements
+- Improve API interactions on first run
+- Improve focus state handling on Android TV/ Fire TV
+- Modify behavior of paywall `restore` action to do be better aligned for platforms and plans 
+
 # v3.0.22 (Jul 11, 2023)
 
 # Changelog
