@@ -1,3 +1,17 @@
+# v3.0.24 (Jul 19, 2023)
+
+# Changelog
+
+## Features
+- Support for new and improve product toggle component for support paywall templates
+
+## Enhancements
+- Play Billing: Remove Amazon Appstore dependency from Google Play build flavor
+- Amazon Appstore: Support new offer eligibility options
+
+## Bugfixes
+- Fix layout issue with list component
+
 # v3.0.23 (Jul 17, 2023)
 
 # Changelog
