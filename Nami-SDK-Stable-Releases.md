@@ -1,3 +1,25 @@
+# v3.1.0 (Jul 27, 2023)
+
+# Changelog
+
+## Breaking Changes
+- `NamiCampaignManager.launch` `paywallActionHandler` not returns a `NamiPaywallEvent` object instead of long list of parameters
+
+## New Features
+- Support for multi-page paywall templates
+- Support for animated product toggle component
+- Select paywall templates now support automatic eligibility detection for free trials, intro offers, and promotional offers
+
+## Enhancements
+- Support image alignment
+
+## Bug Fixes
+- Open legal links via external browser
+
+## Maintenance
+- Update Google Play Billing dependency to 5.1.0
+- Internal improvements and enhancements
+
 # v3.0.24 (Jul 19, 2023)
 
 # Changelog
