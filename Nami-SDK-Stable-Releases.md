@@ -1,3 +1,20 @@
+# v3.1.1 (Aug 3, 2023)
+
+# Changelog
+
+## Enhancements
+- Add template parameters for a paywall loading screen
+
+## Bug Fixes
+- Resolved crash on Amazon Appstore eligibility check
+- Resolved Kotlin reflection issue which could crash when using R8 to minify
+- Resolved a crash if `NamiCustomerManager.deviceId` was called too early in the SDK lifecycle
+- Resolved product segment picker not honoring default segment
+- Resolved issue with product text or buttons not showing on certain templates
+- Resolved issue with list alignment on certain tablet templates
+- Resolved Amazon Appstore purchase issue where certain artifacts weren't sent back to Nami servers
+- Resolved Amazon Appstore issue where paywall may launch again following a successful purchase
+
 # v3.1.0 (Jul 27, 2023)
 
 # Changelog
