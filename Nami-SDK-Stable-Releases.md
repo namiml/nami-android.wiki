@@ -1,3 +1,15 @@
+# v3.1.2 (Aug 15, 2023)
+
+# Changelog
+
+## Bug Fixes
+- Improve product loading on Amazon Appstore
+- Resolve duplicate `NAMI_PURCHASE_SUCCESS` after purchase success
+- Resolve missing `NAMI_CLOSE_PAYWALL` after purchase success
+- Resolve issue with badges on top of product buttons
+- Resolve issue with fill image border radius with drop shadow
+- Resolve issue with customer personalization tokens
+
 # v3.1.1 (Aug 3, 2023)
 
 # Changelog
