@@ -1,3 +1,24 @@
+# v3.1.3 (Aug 23, 2023)
+
+# Changelog
+
+## New Features
+
+- Support for downloadable fonts
+- Support for focus-enabled table component
+
+## Bug Fixes
+
+- Fix race condition when transmitting Amazon Appstore marketplace data needed to conduct purchase validation
+
+## Enhancements
+
+- Aesthetic improvements to paywall launch loading indicator
+- Issue temporary entitlement grants for new purchases so `NamiEntitlementManager.active` and `NamiEntitlementManager.isEntitlementActive` return the expected answer before the server-side validation step has completed
+- Cache fetched campaign and paywall data only when both are retrieved successfully
+- Return `true` from `NamiCampaignManager.isCampaignAvailable` when both the campaign and its paywall data is available to avoid a situation where the campaign is available so we return `true`, but the needed paywall data is not so `NamiCampaignManager.launch` fails.
+- Add `skus` on `NamiPaywallEvent` representing the products being shown on the paywall when such an event fires
+
 # v3.1.2 (Aug 15, 2023)
 
 # Changelog
