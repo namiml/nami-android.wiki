@@ -1,14 +1,20 @@
+# v3.1.5 (Aug 29, 2023)
+
+# Changelog
+
+## Bugfix
+- Rename to ``NamiPaywallManager.buySkuCancelled` to `NamiPaywallManager.buySkuCancel` to align other other platforms.
+
 # v3.1.4 (Aug 28, 2023)
 
 # Changelog
 
 ## Enhancements
 - Modify drop shadow behavior to match Nami Apple SDK
-- Use initial config as a fallback store even if we have newer data from the service
 - Set a shorter provisional entitlement TTL (3 minutes) when purchase environment is sandbox
 - Make provisional entitlement TTL configurable through optional Nami.configure value `provisionalGrantTTL`
 - Allow the provisional grants to be cleared manually via a `NamiEntitlementManager.clearProvisionalEntitlementGrants`
-- Add loading spinner on purchase buttons. When handling your own purchase management, the spinner are disabled when the SDK received `NamiPaywallManager.buySkuComplete` or `NamiPaywallManager.buySkuCancel` calls.
+- Add loading spinner on purchase buttons. When handling your own purchase management, the spinner are disabled when the SDK received `NamiPaywallManager.buySkuComplete` or `NamiPaywallManager.buySkuCancelled` calls.
 
 ## Bugfix
 - Fix a crash in release builds related to provisional entitlement caching
