@@ -3,7 +3,11 @@
 # Changelog
 
 ## Bugfix
-- Rename to ``NamiPaywallManager.buySkuCancelled` to `NamiPaywallManager.buySkuCancel` to align other other platforms.
+- Rename to `NamiPaywallManager.buySkuCancelled` to `NamiPaywallManager.buySkuCancel` to align other other platforms.
+
+## Maintenance
+
+- Use Amazon version of Exoplayer for Amazon SDK build.
 
 # v3.1.4 (Aug 28, 2023)
 
