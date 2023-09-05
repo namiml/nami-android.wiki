@@ -1,3 +1,19 @@
+# v3.1.6 (Sep 5, 2023)
+
+# Changelog
+
+## Bugfix
+- Fix issue with provisional entitlements expiring immediately unless TTL value was provided in through `Nami.configure`
+- Fix issue preventing item in a horizontal container from rendering if it didn't include a height
+- Fix issue preventing drop shadows from appearing on container and button component
+
+## Enhancements
+- Improve the downloadable font caching workflow.
+
+## Maintenance
+
+- Use Amazon version of Exoplayer for Amazon SDK build.
+
 # v3.1.5 (Aug 29, 2023)
 
 # Changelog
