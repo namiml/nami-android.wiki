@@ -8,7 +8,7 @@
 
 ## Enhancements
 
-- Make sure provisional entitlement is created by the time the PURCHASE_SUCCESS PaywallAction fires
+- Make sure provisional entitlement is created by the time the `PURCHASE_SUCCESS` action fires
 
 # v3.1.6 (Sep 5, 2023)
 
