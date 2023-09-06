@@ -1,3 +1,15 @@
+# v3.1.7 (Sep 6, 2023)
+
+# Changelog
+
+## Bug Fixes
+
+- Generate provisional entitlement for Amazon Appstore purchases
+
+## Enhancements
+
+- Make sure provisional entitlement is created by the time the PURCHASE_SUCCESS PaywallAction fires
+
 # v3.1.6 (Sep 5, 2023)
 
 # Changelog
@@ -9,10 +21,6 @@
 
 ## Enhancements
 - Improve the downloadable font caching workflow.
-
-## Maintenance
-
-- Use Amazon version of Exoplayer for Amazon SDK build.
 
 # v3.1.5 (Aug 29, 2023)
 
