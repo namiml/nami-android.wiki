@@ -1,3 +1,11 @@
+# v3.1.8 (Sep 12, 2023)
+
+# Changelog
+
+## Enhancements
+
+- Expose a method for creating `NamiSKU` objects to be used by cross-plaform SDKs (React Native, Flutter, etc.)
+
 # v3.1.7 (Sep 6, 2023)
 
 # Changelog
