@@ -1,3 +1,13 @@
+# v3.1.9 (Sep 13, 2023)
+
+# Changelog
+
+## Bug Fixes
+- Resolve issue where in-app re-subscribe resulted in Google Play error about "Something went wrong..."
+- Suppress end-user text on paywalls if it contains unsubstituted replacement tokens
+- Fix an issue where certain conditional paywall traits where not applied in minified apps.
+- Fix an issue where `NamiCustomerManager.getCustomerAttribute` would not return a value even if the app platform was correctly entitled.
+
 # v3.1.8 (Sep 12, 2023)
 
 # Changelog
