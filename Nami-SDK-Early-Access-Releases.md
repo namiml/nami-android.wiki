@@ -11,11 +11,6 @@
 - Bump targetSdk and compileSdk to 33
 - Bump some dependencies due to above version changes
 
-# v3.1.10-beta.03 (Sep 19, 2023)
-
-## Enhancements
-- Further refine when purchase history updates from Google Play occur.
-
 # v3.1.10-beta.02 (Sep 16, 2023)
 
 ## Enhancements
