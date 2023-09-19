@@ -1,3 +1,31 @@
+# v3.1.10-beta.03 (Sep 19, 2023)
+
+## Bug Fixes
+
+- Attempt to resolve Android 13 crash by moving to safer back press methods
+- Remove a proguard addition that may be leading to another crash
+
+## Maintenance
+
+- Upload mapping outputs when we do a release
+- Bump targetSdk and compileSdk to 33
+- Bump some dependencies due to above version changes
+
+# v3.1.10-beta.03 (Sep 19, 2023)
+
+## Enhancements
+- Further refine when purchase history updates from Google Play occur.
+
+# v3.1.10-beta.02 (Sep 16, 2023)
+
+## Enhancements
+- Refine when purchase history updates from Google Play occur.
+
+# v3.1.10-beta.01 (Sep 15, 2022)
+
+## Bug Fixes
+- Update purchase history from Google Play more often to help ensure cross-grade flow isn't engaged after a subscription expires.
+
 # v3.0.0-alpha.12 (November 9, 2022)
 
 ## New Features
