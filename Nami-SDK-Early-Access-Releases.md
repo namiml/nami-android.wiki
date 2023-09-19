@@ -16,7 +16,7 @@
 ## Enhancements
 - Refine when purchase history updates from Google Play occur.
 
-# v3.1.10-beta.01 (Sep 15, 2022)
+# v3.1.10-beta.01 (Sep 15, 2023)
 
 ## Bug Fixes
 - Update purchase history from Google Play more often to help ensure cross-grade flow isn't engaged after a subscription expires.
