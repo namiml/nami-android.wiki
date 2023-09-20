@@ -9,7 +9,7 @@
 - Update purchase history from Google Play more often to ensure cross-grade flow isn't engaged after a subscription recently expires
 
 ## Maintenance
-- Bump `targetSdk` and `compileSdk` to `33
+- Bump `targetSdk` and `compileSdk` to `33`
 - Improve back button handling to used recommended approach for modern Android
 
 # v3.1.9 (Sep 13, 2023)
