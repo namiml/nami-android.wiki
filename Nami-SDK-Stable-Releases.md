@@ -1,3 +1,16 @@
+# v3.1.11 (Sep 22, 2023)
+
+# Changelog
+
+## Enhancements
+
+- If and external identifier has been passed to Nami via `NamiCustomerManager.login`, Google Play Billing so it will be included on the purchase record in `obfuscatedExternalProfileId` and `obfuscatedExternalAccountId`
+
+## Bug Fixes
+
+- Fix SDK crash if calling NamiCampaignManager functions `isCampaignAvailable`, `allCampaigns`  before SDK is initialized. 
+- Fix SDK crash if calling `NamiCustomerManager` functions `journeyState`, `loggedInId`,  `getCustomerAttribute`, `clearCustomerAttribute`, `clearAllCustomerAttributes`, `setAnonymousMode`, `anonymousModeCapability` before SDK is initialized. 
+
 # v3.1.10 (Sep 20, 2023)
 
 # Changelog
