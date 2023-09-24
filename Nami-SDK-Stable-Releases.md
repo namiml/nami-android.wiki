@@ -1,3 +1,13 @@
+# v3.1.12 (Sep 24, 2023)
+
+## Bug Fixes
+
+- Don't crash if there are both One Time Purchase and Subscriptions products setup in the Control Center. 
+
+## Enhancements
+
+- Added `NamiPaywallManager.isPaywallOpen` to find out if a paywall is currently on screen
+
 # v3.1.11 (Sep 22, 2023)
 
 # Changelog
