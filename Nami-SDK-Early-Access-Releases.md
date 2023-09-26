@@ -1,3 +1,16 @@
+# v3.1.13-rc.01 (Sep 26, 2023)
+
+# Changelog
+
+## Bug Fixes
+
+- Guard `NamiPaywallManager.isPaywallOpen` if SDK has not been initialized
+- Only enable ML functionality on supported accounts
+
+## Enhancements
+
+- Provide an optional completion callback for `Nami.configure`
+
 # v3.1.10-beta.03 (Sep 19, 2023)
 
 ## Bug Fixes
