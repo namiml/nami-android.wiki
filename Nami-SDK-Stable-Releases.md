@@ -1,3 +1,13 @@
+# v3.1.14 (Sep 28, 2023)
+
+# Changelog
+
+## Bug Fixes
+
+- Don't try to handle purchases on Amazon IAP for paywalls-only plans
+- Include Amazon IAP proguard rules
+- Keep a flavor of `Nami.configure` that doesn't accept a callback handler
+
 # v3.1.13 (Sep 26, 2023)
 
 ## Bug Fixes
