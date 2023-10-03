@@ -5,7 +5,7 @@
 ## Bug Fixes
 
 - Fix issue with entitlement activation on Amazon Appstore in production builds
-- Fix purchase environment reports for Google Play builds
+- Fix purchase environment reporting for Google Play builds
 
 # v3.1.14 (Sep 28, 2023)
 
