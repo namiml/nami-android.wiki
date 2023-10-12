@@ -1,3 +1,15 @@
+# v3.1.16 (Oct 11, 2023)
+
+# Changelog
+
+## Enhancements
+
+- If an invalid promo ID is passed from a paywall, pass null through the various paywall callbacks for promoId
+
+## Bug Fixes
+- Fix issue where promo id wasn't coming through the paywall action handler events
+
+
 # v3.1.15 (Oct 3, 2023)
 
 # Changelog
