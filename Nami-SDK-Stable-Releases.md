@@ -1,3 +1,15 @@
+# v3.1.17 (Nov 1, 2023)
+
+# Changelog
+
+## Bug Fixes
+- Resolves an issue where subscription and IAP products couldn't both be on the same paywall
+
+## Enhancements
+
+- Support for ${sku.pricePerDay} smart text for Google Play and Amazon Appstore
+
+
 # v3.1.16 (Oct 11, 2023)
 
 # Changelog
