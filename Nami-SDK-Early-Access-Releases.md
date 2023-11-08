@@ -1,3 +1,18 @@
+# v3.1.19-beta.01 (Nov 8, 2023)
+
+# Changelog
+
+## Enhancements
+- Initial support for Ventura paywall template
+
+# v3.1.18-beta.01 (Nov 6, 2023)
+
+# Changelog
+
+## Maintenance 
+- Downgrade Moshi for a SDK build variant
+
+
 # v3.1.13-rc.01 (Sep 26, 2023)
 
 # Changelog
