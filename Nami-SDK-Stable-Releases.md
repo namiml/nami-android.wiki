@@ -21,7 +21,7 @@
 
 ## Enhancements
 
-- Support for ${sku.pricePerDay} smart text for Google Play and Amazon Appstore
+- Support for `${sku.pricePerDay}` smart text for Google Play and Amazon Appstore
 
 
 # v3.1.16 (Oct 11, 2023)
