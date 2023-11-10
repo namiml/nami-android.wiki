@@ -1,8 +1,22 @@
+# v3.1.18 (Nov 10, 2023)
+
+# Changelog
+
+## Bug Fixes
+- Resolve an issue automatically applying available offer to Google Play checkout
+
+## Enhancements
+
+- Support for Ventura template
+- Simplify `NamiPurchaseSuccess` for paywalls-only plans
+- Improve eligibility detection for supports paywalls, including when product groups are passed into `PaywallLaunchContext`
+
 # v3.1.17 (Nov 1, 2023)
 
 # Changelog
 
 ## Bug Fixes
+- Fix `indexOutOfBounds` crash related to downloadable fonts 
 - Resolves an issue where subscription and IAP products couldn't both be on the same paywall
 
 ## Enhancements
