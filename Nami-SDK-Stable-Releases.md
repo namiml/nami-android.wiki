@@ -3,7 +3,7 @@
 # Changelog
 
 ## Bug Fixes
-- Resolve an issue automatically applying available offer to Google Play checkout
+- Resolve an issue with eligibility detection when multi-product groups are in use
 
 ## Enhancements
 
