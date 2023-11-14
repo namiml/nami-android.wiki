@@ -13,7 +13,7 @@ Version bump.
 
 - Support for Ventura template
 - Simplify `NamiPurchaseSuccess` for paywalls-only plans
-- Improve eligibility detection for supports paywalls, including when product groups are passed into `PaywallLaunchContext`
+- Improve eligibility detection for supported paywalls, including when product groups are passed into `PaywallLaunchContext`
 
 # v3.1.17 (Nov 1, 2023)
 
