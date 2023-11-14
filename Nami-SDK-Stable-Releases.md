@@ -1,12 +1,10 @@
-# v3.1.19 (Nov 13, 2023)
-
 # Changelog
+
+# v3.1.19 (Nov 13, 2023)
 
 Version bump.
 
 # v3.1.18 (Nov 10, 2023)
-
-# Changelog
 
 ## Bug Fixes
 - Resolve an issue with eligibility detection when multi-product groups are in use
@@ -19,8 +17,6 @@ Version bump.
 
 # v3.1.17 (Nov 1, 2023)
 
-# Changelog
-
 ## Bug Fixes
 - Fix `indexOutOfBounds` crash related to downloadable fonts 
 - Resolves an issue where subscription and IAP products couldn't both be on the same paywall
@@ -29,10 +25,7 @@ Version bump.
 
 - Support for `${sku.pricePerDay}` smart text for Google Play and Amazon Appstore
 
-
 # v3.1.16 (Oct 11, 2023)
-
-# Changelog
 
 ## Enhancements
 
@@ -41,10 +34,7 @@ Version bump.
 ## Bug Fixes
 - Fix issue where promo id wasn't coming through the paywall action handler events
 
-
 # v3.1.15 (Oct 3, 2023)
-
-# Changelog
 
 ## Bug Fixes
 
@@ -52,8 +42,6 @@ Version bump.
 - Fix purchase environment reporting for Google Play builds
 
 # v3.1.14 (Sep 28, 2023)
-
-# Changelog
 
 ## Bug Fixes
 
