@@ -1,5 +1,11 @@
 # Changelog
 
+# v3.1.20 (Nov 16, 2023)
+
+## Bugfixes
+
+- Resolve a bug related to invalid product groups and paywall eligibility states
+
 # v3.1.19 (Nov 13, 2023)
 
 Version bump.
