@@ -1,5 +1,13 @@
 # Changelog
 
+
+# v3.1.21-beta.03 (Dec 3, 2023)
+
+- [NC-3600] Implement support for invalid sku detection
+- [NC-3639] Fix HW back button issue when paywall running on top of React Native
+- [NC-3580] Support sku.pricePerWeek smart text
+- [NC-3640] API interface enhancement to facilitate runtime language change
+
 # v3.1.21-beta.02 (Nov 28, 2023)
 
 ## Bug Fixes
