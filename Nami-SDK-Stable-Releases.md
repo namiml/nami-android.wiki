@@ -7,6 +7,7 @@
 - Improve Nami.configure to support runtime reconfiguration
 - Support for runtime language switching for select plans
 - Support for product error states on select paywall templates
+- Support for `sku.pricePerWeek` smart text
 - Improved support for Ventura paywall template
 - Support portrait mode for tablets
 
