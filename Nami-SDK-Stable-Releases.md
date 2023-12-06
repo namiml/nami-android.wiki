@@ -1,5 +1,21 @@
 # Changelog
 
+# v3.1.21 (Dec 5, 2023)
+
+## Enhancements
+
+- Improve Nami.configure to support runtime reconfiguration
+- Support for runtime language switching for select plans
+- Support for product error states on select paywall templates
+- Improved support for Ventura paywall template
+- Support portrait mode for tablets
+
+## Bugfixes
+
+- Resolve an issue with carousel load
+- Fix issue with back button interaction when paywall is running on top of React Native
+
+
 # v3.1.20 (Nov 16, 2023)
 
 ## Bugfixes
