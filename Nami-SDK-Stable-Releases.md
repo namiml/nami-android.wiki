@@ -1,5 +1,19 @@
 # Changelog
 
+# v3.1.22 (Dec 5, 2023)
+
+## Enhancements
+- Add `NamiPaywallManager.dismiss(paywallActivity: Activity, completionHandler: NamiDismissHandler?)`
+- Enhance how initial config files are used to improve fallback scenarios
+- Enhance how paywall data is processed
+
+## Bugfixes
+- Fix alignment for carousel slide
+- Fix text alignment issue on certain templates
+- Fix stacked card image issue
+- Fix error message state when Google Play disconnected 
+- Fix `IllegalStateException` related to exoplayer cache
+
 # v3.1.21 (Dec 5, 2023)
 
 ## Enhancements
