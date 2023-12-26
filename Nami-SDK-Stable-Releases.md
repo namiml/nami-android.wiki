@@ -1,6 +1,6 @@
 # Changelog
 
-# v3.1.22 (Dec 5, 2023)
+# v3.1.22 (Dec 26, 2023)
 
 ## Enhancements
 - Add `NamiPaywallManager.dismiss(paywallActivity: Activity, completionHandler: NamiDismissHandler?)`
