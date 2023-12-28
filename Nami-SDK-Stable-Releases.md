@@ -1,5 +1,11 @@
 # Changelog
 
+# v3.1.23 (Dec 28, 2023)
+
+## Enhancements
+
+- Add a version of `NamiPaywallManager.buySkuCancel` that accepts the paywall activity
+
 # v3.1.22 (Dec 26, 2023)
 
 ## Enhancements
