@@ -1,5 +1,15 @@
 # Changelog
 
+# v3.1.24 (Jan 9, 2024)
+
+## Bug Fixes
+
+- Fix issue with invalid sku detection on paywalls with subscriptions and one-time purchases
+
+## Enhancements
+
+- Add `sku.pricePerMonthRounded` and `pricePerWeekRounded` smart text  variables
+
 # v3.1.23 (Dec 28, 2023)
 
 ## Enhancements
