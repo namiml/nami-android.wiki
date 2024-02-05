@@ -1,5 +1,13 @@
 # Changelog
 
+# 3.1.30 (Feb 5, 2024)
+
+Version bump to align with other platforms.
+
+## Bug Fixes
+
+- Fix background crash when paywall was on screen and system operating in destroy activity or constrained memory environment.
+
 # v3.1.24 (Jan 9, 2024)
 
 ## Bug Fixes
