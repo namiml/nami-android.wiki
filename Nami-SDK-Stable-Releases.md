@@ -1,5 +1,17 @@
 # Changelog
 
+# 3.1.31 (Feb 19, 2024)
+
+## Bug Fixes
+
+- Fix issue with background font downloading which could cause an unhandled exception
+
+## Enhancements
+
+- Support for dynamic purchase buttons
+
+## 
+
 # 3.1.30 (Feb 5, 2024)
 
 Version bump to align with other platforms.
