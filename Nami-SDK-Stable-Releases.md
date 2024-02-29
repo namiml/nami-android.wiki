@@ -1,10 +1,11 @@
 # Changelog
 
-# 3.1.32 (Feb 28, 2024)
+# 3.1.32 (Feb 29, 2024)
 
 ## Bug Fixes
 
 - Fix product height handing on certain templates
+- Improve robustness of over-the-air font installation to account
 
 # 3.1.31 (Feb 19, 2024)
 
