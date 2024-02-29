@@ -1,5 +1,11 @@
 # Changelog
 
+# 3.1.32 (Feb 28, 2024)
+
+## Bug Fixes
+
+- Fix product height handing on certain templates
+
 # 3.1.31 (Feb 19, 2024)
 
 ## Bug Fixes
