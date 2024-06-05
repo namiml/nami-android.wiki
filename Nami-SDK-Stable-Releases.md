@@ -2,7 +2,7 @@
 
 # 3.2.0 (Jun 5, 2024)
 
-# New Features
+## New Features
 
 - Support for the all-new Paywall Creator
 
