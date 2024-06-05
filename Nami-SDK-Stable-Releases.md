@@ -1,5 +1,11 @@
 # Changelog
 
+# 3.2.0 (Jun 5, 2024)
+
+# New Features
+
+- Support for the all-new Paywall Creator
+
 # 3.1.32 (Feb 29, 2024)
 
 ## Bug Fixes
