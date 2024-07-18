@@ -1,25 +1,57 @@
 # Changelog
 
+# v3.2.1-beta.01 (Jul 18, 2024)
+
+## Breaking Changes
+
+- Adopt Google Play Billing 7
+- Bump Android compile sdk to 34
+- Bump Kotlin dependency to 1.6.20
+- Bump Jetpack Compose dependencies
+
+## New Features
+- Support responsive grid component
+- Support HLS video
+- Support advanced video features 
+
+## Bug Fixes
+
+- Fix free trial duration not showing up on Amazon
+- Fix issue with product text floating left
+- Fix issue with or conditional check
+- Fix issue with launch context item not always being applied between launches
+- Fix issue with marketplace country reporting
+- Fix certain images and list in collapse component not redenering
+- Fix wrapper color issue
+- Fix background video resizing
+- Fix issue with video playing in background
+
+## Enhancements
+
+- Support operating in paywalls-only mode on Amazon
+- Support conditional based on product entitlement
+- Improve collapse component behavior
+
 
 # v3.1.21-beta.03 (Dec 3, 2023)
 
-- [NC-3600] Implement support for invalid sku detection
-- [NC-3639] Fix HW back button issue when paywall running on top of React Native
-- [NC-3580] Support sku.pricePerWeek smart text
-- [NC-3640] API interface enhancement to facilitate runtime language change
+- Implement support for invalid sku detection
+- Fix HW back button issue when paywall running on top of React Native
+- Support sku.pricePerWeek smart text
+- API interface enhancement to facilitate runtime language change
 
 # v3.1.21-beta.02 (Nov 28, 2023)
 
 ## Bug Fixes
 
-- [NC-3587] Fix incorrect styling in Ventura slide list 
-- [NC-3595/NC-3593] Fix Ventura checkbox not clickable and legal text not appearing fully
-- [NC-3597] Fix Ventura fitContent product button setting not working
+- Fix incorrect styling in Ventura slide list 
+- Fix Ventura checkbox not clickable and legal text not appearing fully
+- Fix Ventura fitContent product button setting not working
 
 ## Enhancements
 
-- [NC-3437] Support or-assertions in conditionals 
-- [NC-3585] Refactor `Nami.configure` function to support runtime reconfiguration 
+- Support or-assertions in conditionals 
+- Refactor `Nami.configure` function to support runtime reconfiguration 
 
 # v3.1.21-beta.01 (Nov 19, 2023)
 
