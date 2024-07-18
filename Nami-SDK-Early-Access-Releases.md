@@ -6,7 +6,7 @@
 
 - Adopt Google Play Billing 7
 - Bump Android compile sdk to 34
-- Bump Kotlin dependency to 1.6.20
+- Bump Kotlin dependency to 1.8.20
 - Bump Jetpack Compose dependencies
 
 ## New Features
