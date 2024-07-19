@@ -25,13 +25,14 @@
 - Fix wrapper color issue
 - Fix background video resizing
 - Fix issue with video playing in background
+- Fix amazon conversion reporting in paywalls only
 
 ## Enhancements
 
 - Support operating in paywalls-only mode on Amazon
 - Support conditional based on product entitlement
 - Improve collapse component behavior
-
+- Allow rotation on supported tablet paywalls
 
 # v3.1.21-beta.03 (Dec 3, 2023)
 
