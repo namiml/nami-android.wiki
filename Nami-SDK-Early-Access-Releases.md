@@ -1,5 +1,14 @@
 # Changelog
 
+# v3.2.1-beta.02 (Jul 23, 2024)
+
+# Enhancements
+- Support for horizontal items in responsive grid
+- Support for hidden components
+
+## Bug Fixes
+- Fix issue with images rendering too small
+
 # v3.2.1-beta.01 (Jul 18, 2024)
 
 ## Breaking Changes
@@ -7,7 +16,7 @@
 - Adopt Google Play Billing 7
 - Bump Android compile sdk to 34
 - Bump Kotlin dependency to 1.8.20
-- Bump Jetpack Compose dependencies
+- Bump Jetpack Compose dependencies 
 
 ## New Features
 - Support responsive grid component
@@ -15,7 +24,6 @@
 - Support advanced video features 
 
 ## Bug Fixes
-
 - Fix free trial duration not showing up on Amazon
 - Fix issue with product text floating left
 - Fix issue with or conditional check
