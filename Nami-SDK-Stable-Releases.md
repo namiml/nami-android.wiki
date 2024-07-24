@@ -1,5 +1,39 @@
 # Changelog
 
+# 3.2.1 (Jul 24, 2024)
+
+## Breaking Changes
+
+- Adopt Google Play Billing 7.0.0
+- Bump Android compile sdk to 34
+- Bump Kotlin dependency to 1.8.20
+
+## New Features
+- Support responsive grid component
+- Support HLS video
+- Support advanced video features 
+
+## Bug Fixes
+- Fix free trial duration not showing up on Amazon
+- Fix issue with product text floating left
+- Fix issue with or conditional check
+- Fix issue with launch context item not always being applied between launches
+- Fix issue with marketplace country reporting
+- Fix certain images and list in collapse component not redenering
+- Fix wrapper color issue
+- Fix background video resizing
+- Fix issue with video playing in background
+- Fix amazon conversion reporting in paywalls only
+- Fix issue with images rendering too small
+
+## Enhancements
+
+- Support operating in paywalls-only mode on Amazon
+- Support conditional based on product entitlement
+- Improve collapse component behavior
+- Support for horizontal items in responsive grid
+- Support for hidden components
+
 # 3.2.0 (Jun 5, 2024)
 
 ## New Features
