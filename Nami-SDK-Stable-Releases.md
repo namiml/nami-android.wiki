@@ -1,5 +1,25 @@
 # Changelog
 
+# 3.2.2 (Aug 8, 2024)
+
+## Bug Fixes
+
+- Fix crash with entitlements related to dependency update
+- Fix text list item not updating on Lionfish
+- Fix icons not rendering as expected
+- Fix full screen background image problem
+- Fix content fill color not filling entire screen
+- Fix collapse component overlap issue
+- Fix inconsistent behavior when setting product badge
+- Fix text alignment issue when supportsRtl is false
+
+## Enhancements
+
+- Support multiple responsive grids
+- Support dynamic container fill color
+- Support side loading products post paywall raise
+- Support conditionals for device orientation
+
 # 3.2.1 (Jul 24, 2024)
 
 ## Breaking Changes
