@@ -10,8 +10,10 @@
 - Fix crash when trying to report a purchase before a device id is set
 - Fix issue causing superfluous API requests for certain plans
 - Fix hiding condition components
-- Ignore default product group when displaySingleGroup is false
 - Resolve issue with Amazon support when Nami is not responsible for IAP flow
+
+# Enhancements
+- use disableSingleGroup flag for more precise eligibility check
 
 # 3.2.2 (Aug 8, 2024)
 
