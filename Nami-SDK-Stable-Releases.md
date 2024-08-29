@@ -1,8 +1,17 @@
 # Changelog
 
-# 3.2.2.1 (Aug 13, 2024)
+# 3.2.3 (Aug 29, 2024)
 
-- Support `disableAmazonProducts` config feature flag to disable Amazon IAP codepaths (advanced use case) 
+## Bug Fixes
+
+- Fix issue with default product not being set on first launch
+- Fix swipe back crash from web view
+- Fix invalid url crash
+- Fix crash when trying to report a purchase before a device id is set
+- Fix issue causing superfluous API requests for certain plans
+- Fix hiding condition components
+- Ignore default product group when displaySingleGroup is false
+- Resolve issue with Amazon support when Nami is not responsible for IAP flow
 
 # 3.2.2 (Aug 8, 2024)
 
