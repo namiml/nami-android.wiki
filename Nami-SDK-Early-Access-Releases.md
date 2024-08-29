@@ -1,5 +1,9 @@
 # Changelog
 
+# v3.2.2.1 (Aug 13, 2024)
+
+- Support `disableAmazonProducts` config feature flag to disable Amazon IAP codepaths (advanced use case) 
+
 # v3.2.1-beta.02 (Jul 23, 2024)
 
 # Enhancements
