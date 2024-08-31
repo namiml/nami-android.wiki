@@ -1,5 +1,13 @@
 # Changelog
 
+# 3.2.3.1 (Aug 30, 2024)
+
+## Bug Fixes
+
+- Bump `targetSdkVersion` to `34`
+- Don't interrupt first run lifecycle when Google Play is unavailable
+- Make initial config data available even sooner in the 
+
 # 3.2.3 (Aug 29, 2024)
 
 ## Bug Fixes
