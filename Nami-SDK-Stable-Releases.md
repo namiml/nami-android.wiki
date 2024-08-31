@@ -6,7 +6,7 @@
 
 - Bump `targetSdkVersion` to `34`
 - Don't interrupt first run lifecycle when Google Play is unavailable
-- Make initial config data available even sooner in the 
+- Make initial config data available even sooner in the lifecycle 
 
 # 3.2.3 (Aug 29, 2024)
 
