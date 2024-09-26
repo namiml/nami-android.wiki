@@ -1,5 +1,22 @@
 # Changelog
 
+# 3.2.4 (Sep 26, 2024)
+
+## Enhancements
+- Support vertical align bottom in product container
+- Support displaying phase 2 promotional pricing
+
+## Bug Fixes
+- Fix video background not appearing properly
+- Fix product info not appearing for 1 product group
+- Fix paywall closed on back press on firetv/androidtv
+- Suppress certain api calls when device isn't registered
+- Don't fetch amazon product if amazon disabled build
+- Don't skip product fetch if permitted by cached app config
+- Fix carousel indicator positioning
+- Fix video component not hiding
+- Fix issue with mp4 videos not loading
+
 # 3.2.3.1 (Aug 30, 2024)
 
 ## Bug Fixes
