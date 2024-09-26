@@ -15,7 +15,6 @@
 - Don't skip product fetch if permitted by cached app config
 - Fix carousel indicator positioning
 - Fix video component not hiding
-- Resolve
 
 # 3.2.3.1 (Aug 30, 2024)
 
