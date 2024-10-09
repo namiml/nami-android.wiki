@@ -1,5 +1,19 @@
 # Changelog
 
+# 3.2.5 (Oct 9, 2024)
+
+## Enhancements
+
+- Adjust handling of validate product group to utilize paywall capabilities
+
+## Bug Fixes
+
+- Fix issue with trial and promo offer eligibility detection for multi-page offers
+- Fix issue with unavailable sku detection on paywall
+- Fix issue with invalid sku detection on paywall
+- Fix issue with free offer display
+- Fix issue with invalid text wrapping on strikethrough text
+
 # 3.2.4 (Sep 26, 2024)
 
 ## Enhancements
