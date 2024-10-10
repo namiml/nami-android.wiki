@@ -1,5 +1,11 @@
 # Changelog
 
+# 3.2.6 (Oct 10, 2024)
+
+## Bug Fixes
+
+- Fix issue where paywall can't be re-launched after return from background when `launchMode` is `singleTask`
+
 # 3.2.5 (Oct 9, 2024)
 
 ## Enhancements
