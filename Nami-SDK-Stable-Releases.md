@@ -1,5 +1,14 @@
 # Changelog
 
+# 3.2.7 (Oct 27, 2024)
+
+## Bug Fixes
+
+- Make sure text does not get detected as a linkable phone number
+- Fix video stretching issue on Android 13 and below
+- Remove extract padding from certain components
+- Fix paywall scrolling on tablets in landscape mode
+
 # 3.2.6 (Oct 10, 2024)
 
 ## Bug Fixes
