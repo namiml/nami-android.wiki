@@ -1,5 +1,11 @@
 # Changelog
 
+# 3.2.8 (Nov 7, 2024)
+
+## Enhancements
+
+- Disabling promos on paywall to disables auto-detection and application of available offers
+
 # 3.2.7 (Oct 27, 2024)
 
 ## Bug Fixes
