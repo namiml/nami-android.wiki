@@ -14,7 +14,7 @@
 
 ## Enhancements
 
-- Disabling promos on paywall to disables auto-detection and application of available offers
+- Disabling promos on paywall disables auto-detection and application of available offers
 
 # 3.2.7 (Oct 27, 2024)
 
