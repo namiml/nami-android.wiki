@@ -1,5 +1,15 @@
 # Changelog
 
+# 3.2.9 (Jan 30, 2025)
+
+## Bug Fixes
+
+- Fix potential ANR during paywall closure
+
+## Enhancements
+
+-  Allow selected sku conditions outside the product container
+
 # 3.2.8 (Nov 7, 2024)
 
 ## Enhancements
