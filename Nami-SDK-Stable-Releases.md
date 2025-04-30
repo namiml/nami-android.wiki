@@ -5,7 +5,7 @@
 ## New Features
 
 - Support radio button component
-- Support confirm to purchase
+- Support confirm before purchase for purchase buttons
 
 ## Enhancements
 
