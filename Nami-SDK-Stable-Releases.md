@@ -1,5 +1,21 @@
 # Changelog
 
+# 3.2.10 (Apr 30, 2025)
+
+## New Features
+
+- Support radio button component
+- Support confirm to purchase
+
+## Enhancements
+
+- Allow paywall conditions based upon product type
+- Support disabling & enabling user interaction `NamiPaywallManager.allowUserInteraction`
+
+## Bug Fixes
+
+- Fix content alignment and padding issue on driftwood
+
 # 3.2.9 (Jan 30, 2025)
 
 ## Bug Fixes
