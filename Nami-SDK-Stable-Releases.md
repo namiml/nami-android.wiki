@@ -1,7 +1,5 @@
 # Changelog
 
-# Changelog
-
 # 3.2.11 (May 22, 2025)
 
 ## Bug Fixes
