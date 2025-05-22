@@ -1,5 +1,14 @@
 # Changelog
 
+# Changelog
+
+# 3.2.11 (May 22, 2025)
+
+## Bug Fixes
+
+- Fix an issue with top margin on Android 15 where edge-to-edge is now default behavior
+- Fix an issue where disabling & enabling user interaction wasn't working properly on AndroidTV
+
 # 3.2.10 (Apr 30, 2025)
 
 ## New Features
