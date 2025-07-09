@@ -1,5 +1,42 @@
 # Changelog
 
+# 3.3.0 (Jul 9, 2025)
+
+## New Features
+
+- **Nami Flow**  
+  - Support for Nami Flow experiences
+
+- **New UI Components**  
+  - Added toggle switch UI component with animation improvements and accessibility support  
+  - New form components to capture user input
+
+- **Device & Platform Context**  
+  - Device ID generation now occurs on-device for improved first-run experience
+
+- **Accessibility Improvements**  
+  - Support for screenreader text on toggle switches and video components.  
+  - Added accessibility hints for better navigation.  
+  - Improved default focus behavior for Android TV / Fire TV remote users.
+
+### Enhancements
+
+- Added screenreader text support for more components  
+- Enabled conditions based on slide variables and SKU type  
+- Audience split logic now includes on-device ID generation and split positioning  
+- Introduced ProGuard rules to preserve Retrofit generics for improved compatibility  
+
+### Bug Fixes
+
+- Fixed a crash on startup related when in airplane mode
+
+### Enhancements
+
+- Enhanced safe area calculation for layout correctness  
+- Shifted Retrofit generic preservation to consumer rules for consistency  
+- Improved Gradle and CI reliability with logging and memory usage limits  
+- Updated API format for 3.3.0 compatibility
+
 # 3.2.11 (May 22, 2025)
 
 ## Bug Fixes
